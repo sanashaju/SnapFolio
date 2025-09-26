@@ -31,7 +31,7 @@ Designed with a **clean layout**, **mobile-first approach**, and smooth navigati
 ## 🔗 Links
 
 - **Live Demo**: [View Portfolio](https://sanashaju.github.io/Portfolio/)  
-- **GitHub Repository**: [Portfolio Repo](https://github.com/sanashaju/Portfolio.git)  
+- **GitHub Repository**: [Portfolio Repo](https://github.com/sanashaju/Portfolio)  
 
 ---
 
@@ -39,7 +39,7 @@ Designed with a **clean layout**, **mobile-first approach**, and smooth navigati
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/portfolio.git
+   git clone https://github.com/sanashaju/Portfolio.git
    cd portfolio
 2. Open the folder in VS Code
 
